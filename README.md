@@ -37,7 +37,7 @@ Visitors can browse the luxury car fleet with transparent `₹` pricing and disc
 
 ## Features
 
-- **Clean Static Architecture:** Organized separation of `index.html`, `css/style.css`, `js/script.js`, `assets/`, and `screenshot/`.
+- **Clean Static Architecture & Custom SVG Favicon:** Organized separation of `index.html`, `css/style.css`, `js/script.js`, `assets/` (including `assets/favicon.svg`), and `screenshot/`.
 - **Responsive Navigation & Mobile Menu:** Sticky dark-mode header with smooth scrolling, active section highlighting on scroll, and a collapsible mobile hamburger menu.
 - **Luxury Fleet Grid with `₹` Pricing & Discount Tags:** 3-column responsive grid displaying `15% OFF` / `20% OFF` discount badges, struck-through original prices, current `₹` rates, and aligned vehicle specification icons.
 - **Multi-Column Our Service Bento Grid:** Responsive 6-column bento layout (3 cards on the first row, 2 wider cards on the second row on desktop) with hover elevation and icon animations.
@@ -91,9 +91,8 @@ Landing_Page_-Renting-a-Car/
 │   └── video/
 │       └── Comapny Video Clip.mp4
 │
-└── screenshot/                 # Desktop & mobile UI screenshots
-    ├── desktop-hero.png
-
+└── screenshot/                 # UI screenshot
+    └── desktop-hero.png
 ```
 
 ---
