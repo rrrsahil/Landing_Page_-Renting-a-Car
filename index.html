@@ -1,201 +1,401 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>LUXURY CAR RENTALS LANDING PAGE</title>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Spark Car Rental — Luxury car rentals available 24/7 with transparent pricing and a diverse fleet."
+    />
+    <title>Spark Car Rental | Luxury Car Rentals</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/Logo.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <header id="header">
-      <div class="header-content-div">
-        <a href="#home-sec">
-          <img src="/images/Logo.jpg" alt="Company Logo" id="header-img"/>
+      <div class="container header-content-div">
+        <a href="#home-sec" class="brand-link">
+          <img src="assets/images/Logo.jpg" alt="Spark Car Rental Logo" id="header-img" />
         </a>
-        <nav id="nav-bar">
-          <a href="#about" class="nav-link">ABOUT</a>
-          <a href="#varieties" class="nav-link">DIVERSITY</a>
-          <a href="#our-service" class="nav-link">OUR SERVICE</a>
-          <a href="#benefits" class="nav-link">BENEFITS</a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="nav-bar"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="nav-bar" aria-label="Main navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#varieties" class="nav-link">Fleet</a>
+          <a href="#our-service" class="nav-link">Our Service</a>
+          <a href="#benefits" class="nav-link">Benefits</a>
+          <a href="#contact" class="nav-link nav-cta">Book Now</a>
         </nav>
       </div>
     </header>
+
     <main>
-      <section id="home-sec" class="flexible home-sec">
-        <div class="eye-grabber-img">
-          <img src="/images/Home.png" alt="Image of Apples" />
-        </div>
-        <div class="eye-grabber">
-          <h1>LUXURY CAR RENTALS</h1>
-          <h2>Welcome to Spark Car Rental. We provide the best quality cars at affordable prices. Always ready to serve your needs for car rental for 24 hours.</h2>
-          <button class="btn" onclick="window.location.href = '#contact';">Start Renting a Car</button>
+      <section id="home-sec" class="home-sec">
+        <div class="container hero-grid">
+          <div class="eye-grabber-img">
+            <img src="assets/images/Home.png" alt="Spark Car Rental luxury vehicle showcase" />
+          </div>
+          <div class="eye-grabber">
+            <span class="hero-badge">24/7 Premium Car Rental</span>
+            <h1>LUXURY CAR RENTALS</h1>
+            <p class="hero-subtitle">
+              Welcome to Spark Car Rental. We provide the best quality cars at
+              affordable prices — always ready to serve your car rental needs
+              24 hours a day.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn">Start Renting a Car</a>
+              <a href="#varieties" class="btn btn-outline">Explore Fleet</a>
+            </div>
+          </div>
         </div>
       </section>
+
       <section id="about" class="sec-padding">
-        <h3 class="section-heading">ABOUT US</h3>
-        <div class="sec-content-div flexible">
-          <p>
-            Welcome to Spark Car Rental, where every journey sparks with excitement and reliability. At Spark, we pride ourselves on providing top-notch car rental services tailored to meet your every need. Whether you're exploring the urban jungle or embarking on a scenic road trip, our diverse fleet of vehicles ensures there's something for everyone. With a commitment to excellence, we prioritize customer satisfaction above all else, offering competitive rates and hassle-free booking experiences. Our team of dedicated professionals strives to deliver unparalleled service, ensuring your rental experience is seamless from start to finish. From economy cars to luxury SUVs, each vehicle in our fleet undergoes rigorous maintenance to guarantee optimal performance and safety. At Spark Car Rental, we don't just rent cars; we ignite unforgettable adventures. Experience the difference with Spark today!
+        <div class="container">
+          <h2 class="section-heading">ABOUT US</h2>
+          <p class="section-subheading">
+            Every journey sparks with excitement, comfort, and reliability.
           </p>
-          <img src="/images/CAr.jpeg" alt="Car images" width="1000px">
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                Welcome to Spark Car Rental, where every journey sparks with
+                excitement and reliability. At Spark, we pride ourselves on
+                providing top-notch car rental services tailored to meet your
+                every need.
+              </p>
+              <p>
+                Whether you're exploring the urban jungle or embarking on a
+                scenic road trip, our diverse fleet of vehicles ensures there's
+                something for everyone. With a commitment to excellence, we
+                prioritize customer satisfaction above all else, offering
+                competitive rates and hassle-free booking experiences.
+              </p>
+              <p>
+                From economy cars to luxury SUVs, each vehicle in our fleet
+                undergoes rigorous maintenance to guarantee optimal performance
+                and safety. At Spark Car Rental, we don't just rent cars; we
+                ignite unforgettable adventures.
+              </p>
+              <div class="about-stats">
+                <div class="stat-item">
+                  <strong>24/7</strong>
+                  <span>Customer Support</span>
+                </div>
+                <div class="stat-item">
+                  <strong>6+</strong>
+                  <span>Luxury Models</span>
+                </div>
+                <div class="stat-item">
+                  <strong>100%</strong>
+                  <span>Inspected Fleet</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-media">
+              <img src="assets/images/CAr.jpeg" alt="Spark Car Rental luxury fleet" />
+            </div>
+          </div>
         </div>
       </section>
+
       <section id="varieties" class="sec-padding">
-        <h3 class="section-heading">DIVERSITY</h3>
-        <div class="sec-content-div flexible">
-          <div class="tile">
-            <img src="/images/MG car.jpeg" alt="MG" />
-            <h4>MG HS <br>Rental Cost: $579.34</h4>
-            <p>
-              <img src="/images/MAN.png" class="details" alt="man"> 5 Passangers Seats<br>
-              <img src="/images/BAG.png" class="details" alt="bag"> 1 Large 2 small<br>
-              <img src="/images/kilometer.png" class="details" alt="kilometer">50km/Day(Additional distance charges: $0.28 per km -excluding taxes)<br>
-              <img src="/images/automatic.png" class="details" alt="Automatic"> Automatic / Manual<br>
-              <img src="/images/Air Conditioning.png" class="details" alt="Airconditing">Air-Conditioning<br>
-              <img src="/images/car-door.png" class="details" alt="door"> 4 Doors<br>
-              <img src="/images/petrol pump.png" class="details" alt="fuel">Full to full<br>
-            </p>
-          </div>
-          <div class="tile">
-            <img src="/images/Mahindra.jpeg" alt="Mahindra"/>
-            <h4>Mahindra XUV700 <br>Rental Cost: $500.35</h4>
-            <p>
-              <img src="/images/MAN.png" class="details" alt="man"> 5 Passangers Seats<br>
-              <img src="/images/BAG.png" class="details" alt="bag"> 1 Large 2 small<br>
-              <img src="/images/kilometer.png" class="details" alt="kilometer">50km/Day(Additional distance charges: $0.28 per km -excluding taxes)<br>
-              <img src="/images/automatic.png" class="details" alt="Automatic"> Automatic / Manual<br>
-              <img src="/images/Air Conditioning.png" class="details" alt="Airconditing">Air-Conditioning<br>
-              <img src="/images/car-door.png" class="details" alt="door"> 4 Doors<br>
-              <img src="/images/petrol pump.png" class="details" alt="fuel">Full to full<br>
-            </p>
-          </div>
-          <div class="tile">
-            <img src="/images/BMW.jpeg" alt="BMW"/>
-            <h4>BMW M3 <br>Rental Cost: $679.43</h4>
-            <p>
-              <img src="/images/MAN.png" class="details" alt="man"> 4 Passangers Seats<br>
-              <img src="/images/BAG.png" class="details" alt="bag"> 1 Large 2 small<br>
-              <img src="/images/kilometer.png" class="details" alt="kilometer">70km/Day(Additional distance charges: $0.29 per km -excluding taxes)<br>
-              <img src="/images/automatic.png" class="details" alt="Automatic"> Automatic / Manual<br>
-              <img src="/images/Air Conditioning.png" class="details" alt="Airconditing">Air-Conditioning<br>
-              <img src="/images/car-door.png" class="details" alt="door"> 4 Doors<br>
-              <img src="/images/petrol pump.png" class="details" alt="fuel">Full to full<br>
-            </p>
-          </div>
-          <div class="tile">
-            <img src="/Landing page/images/Ford.jpeg" alt="Ford" />
-            <h4>Ford Mustang <br>Rental Cost: $599.37</h4>
-            <p>
-              <img src="/images/MAN.png" class="details" alt="man"> 5 Passangers Seats<br>
-              <img src="/images/BAG.png" class="details" alt="bag"> 2 Large 2 small<br>
-              <img src="/images/kilometer.png" class="details" alt="kilometer">60km/Day(Additional distance charges: $0.30 per km -excluding taxes)<br>
-              <img src="/images/automatic.png" class="details" alt="Automatic"> Automatic / Manual<br>
-              <img src="/images/Air Conditioning.png" class="details" alt="Airconditing">Air-Conditioning<br>
-              <img src="/images/car-door.png" class="details" alt="door"> 2 Doors<br>
-              <img src="/images/petrol pump.png" class="details" alt="fuel">Full to full<br>
-            </p>
-          </div>
-          <div class="tile">
-            <img src="/images/Rolls-Royce.jpeg" alt="Rolls-Royce" />
-            <h4>Rolls-Royce Cullinun <br>Rental Cost: $995</h4>
-            <p>
-              <img src="/images/MAN.png" class="details" alt="man"> 5 Passangers Seats<br>
-              <img src="/images/BAG.png" class="details" alt="bag"> 1 Large<br>
-              <img src="/images/kilometer.png" class="details" alt="kilometer">40km/Day(Additional distance charges: $0.40 per km -excluding taxes)<br>
-              <img src="/images/automatic.png" class="details" alt="Automatic"> Automatic / Manual<br>
-              <img src="/images/Air Conditioning.png" class="details" alt="Airconditing">Air-Conditioning<br>
-              <img src="/images/car-door.png" class="details" alt="door"> 4 Doors<br>
-              <img src="/images/petrol pump.png" class="details" alt="fuel">Full to full<br>
-            </p>
-          </div>
-          <div class="tile">
-            <img src="/images/Telsa.jpeg" alt="Telsa" />
-            <h4>Telsa Model X <br>Rental Cost: $899.99</h4>
-            <p>
-              <img src="/images/MAN.png" class="details" alt="man"> 5 Passangers Seats<br>
-              <img src="/images/BAG.png" class="details" alt="bag"> 1 Large 2 small<br>
-              <img src="/images/kilometer.png" class="details" alt="kilometer">50km/Day(Additional distance charges: $0.24 per km -excluding taxes)<br>
-              <img src="/images/automatic.png" class="details" alt="Automatic"> Automatic / Manual<br>
-              <img src="/images/Air Conditioning.png" class="details" alt="Airconditing">Air-Conditioning<br>
-              <img src="/images/car-door.png" class="details" alt="door"> 4 Doors<br>
-              <img src="/images/petrol pump.png" class="details" alt="fuel">Full to full<br>
-            </p>
+        <div class="container">
+          <h2 class="section-heading">OUR FLEET</h2>
+          <p class="section-subheading">
+            Choose from our curated lineup of SUVs, sports coupes, and luxury sedans.
+          </p>
+          <div class="fleet-grid">
+            <article class="tile">
+              <div class="tile-img-wrap">
+                <img src="assets/images/MG car.jpeg" alt="MG HS" />
+                <span class="discount-badge">20% OFF</span>
+                <span class="price-badge"><del>₹6,250</del> ₹4,999</span>
+              </div>
+              <div class="tile-body">
+                <h3>MG HS</h3>
+                <ul class="specs-list">
+                  <li><img src="assets/images/MAN.png" class="details" alt="Passengers" /><span>5 Passenger Seats</span></li>
+                  <li><img src="assets/images/BAG.png" class="details" alt="Luggage" /><span>1 Large, 2 Small Bags</span></li>
+                  <li><img src="assets/images/kilometer.png" class="details" alt="Mileage" /><span>50 km/Day (₹24/km extra, excl. tax)</span></li>
+                  <li><img src="assets/images/automatic.png" class="details" alt="Transmission" /><span>Automatic / Manual</span></li>
+                  <li><img src="assets/images/Air Conditioning.png" class="details" alt="Air Conditioning" /><span>Air-Conditioning</span></li>
+                  <li><img src="assets/images/car-door.png" class="details" alt="Doors" /><span>4 Doors</span></li>
+                  <li><img src="assets/images/petrol pump.png" class="details" alt="Fuel" /><span>Full to Full</span></li>
+                </ul>
+                <button type="button" class="btn btn-card book-car-btn" data-car="MG HS (₹4,999)">
+                  Rent MG HS
+                </button>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile-img-wrap">
+                <img src="assets/images/Mahindra.jpeg" alt="Mahindra XUV700" />
+                <span class="discount-badge">15% OFF</span>
+                <span class="price-badge"><del>₹5,050</del> ₹4,299</span>
+              </div>
+              <div class="tile-body">
+                <h3>Mahindra XUV700</h3>
+                <ul class="specs-list">
+                  <li><img src="assets/images/MAN.png" class="details" alt="Passengers" /><span>5 Passenger Seats</span></li>
+                  <li><img src="assets/images/BAG.png" class="details" alt="Luggage" /><span>1 Large, 2 Small Bags</span></li>
+                  <li><img src="assets/images/kilometer.png" class="details" alt="Mileage" /><span>50 km/Day (₹24/km extra, excl. tax)</span></li>
+                  <li><img src="assets/images/automatic.png" class="details" alt="Transmission" /><span>Automatic / Manual</span></li>
+                  <li><img src="assets/images/Air Conditioning.png" class="details" alt="Air Conditioning" /><span>Air-Conditioning</span></li>
+                  <li><img src="assets/images/car-door.png" class="details" alt="Doors" /><span>4 Doors</span></li>
+                  <li><img src="assets/images/petrol pump.png" class="details" alt="Fuel" /><span>Full to Full</span></li>
+                </ul>
+                <button type="button" class="btn btn-card book-car-btn" data-car="Mahindra XUV700 (₹4,299)">
+                  Rent XUV700
+                </button>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile-img-wrap">
+                <img src="assets/images/BMW.jpeg" alt="BMW M3" />
+                <span class="discount-badge">20% OFF</span>
+                <span class="price-badge"><del>₹7,499</del> ₹5,999</span>
+              </div>
+              <div class="tile-body">
+                <h3>BMW M3</h3>
+                <ul class="specs-list">
+                  <li><img src="assets/images/MAN.png" class="details" alt="Passengers" /><span>4 Passenger Seats</span></li>
+                  <li><img src="assets/images/BAG.png" class="details" alt="Luggage" /><span>1 Large, 2 Small Bags</span></li>
+                  <li><img src="assets/images/kilometer.png" class="details" alt="Mileage" /><span>70 km/Day (₹25/km extra, excl. tax)</span></li>
+                  <li><img src="assets/images/automatic.png" class="details" alt="Transmission" /><span>Automatic / Manual</span></li>
+                  <li><img src="assets/images/Air Conditioning.png" class="details" alt="Air Conditioning" /><span>Air-Conditioning</span></li>
+                  <li><img src="assets/images/car-door.png" class="details" alt="Doors" /><span>4 Doors</span></li>
+                  <li><img src="assets/images/petrol pump.png" class="details" alt="Fuel" /><span>Full to Full</span></li>
+                </ul>
+                <button type="button" class="btn btn-card book-car-btn" data-car="BMW M3 (₹5,999)">
+                  Rent BMW M3
+                </button>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile-img-wrap">
+                <img src="assets/images/Ford.jpeg" alt="Ford Mustang" />
+                <span class="discount-badge">15% OFF</span>
+                <span class="price-badge"><del>₹6,250</del> ₹5,299</span>
+              </div>
+              <div class="tile-body">
+                <h3>Ford Mustang</h3>
+                <ul class="specs-list">
+                  <li><img src="assets/images/MAN.png" class="details" alt="Passengers" /><span>5 Passenger Seats</span></li>
+                  <li><img src="assets/images/BAG.png" class="details" alt="Luggage" /><span>2 Large, 2 Small Bags</span></li>
+                  <li><img src="assets/images/kilometer.png" class="details" alt="Mileage" /><span>60 km/Day (₹26/km extra, excl. tax)</span></li>
+                  <li><img src="assets/images/automatic.png" class="details" alt="Transmission" /><span>Automatic / Manual</span></li>
+                  <li><img src="assets/images/Air Conditioning.png" class="details" alt="Air Conditioning" /><span>Air-Conditioning</span></li>
+                  <li><img src="assets/images/car-door.png" class="details" alt="Doors" /><span>2 Doors</span></li>
+                  <li><img src="assets/images/petrol pump.png" class="details" alt="Fuel" /><span>Full to Full</span></li>
+                </ul>
+                <button type="button" class="btn btn-card book-car-btn" data-car="Ford Mustang (₹5,299)">
+                  Rent Mustang
+                </button>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile-img-wrap">
+                <img src="assets/images/Rolls-Royce.jpeg" alt="Rolls-Royce Cullinan" />
+                <span class="discount-badge">15% OFF</span>
+                <span class="price-badge"><del>₹9,999</del> ₹8,499</span>
+              </div>
+              <div class="tile-body">
+                <h3>Rolls-Royce Cullinan</h3>
+                <ul class="specs-list">
+                  <li><img src="assets/images/MAN.png" class="details" alt="Passengers" /><span>5 Passenger Seats</span></li>
+                  <li><img src="assets/images/BAG.png" class="details" alt="Luggage" /><span>1 Large Bag</span></li>
+                  <li><img src="assets/images/kilometer.png" class="details" alt="Mileage" /><span>40 km/Day (₹34/km extra, excl. tax)</span></li>
+                  <li><img src="assets/images/automatic.png" class="details" alt="Transmission" /><span>Automatic / Manual</span></li>
+                  <li><img src="assets/images/Air Conditioning.png" class="details" alt="Air Conditioning" /><span>Air-Conditioning</span></li>
+                  <li><img src="assets/images/car-door.png" class="details" alt="Doors" /><span>4 Doors</span></li>
+                  <li><img src="assets/images/petrol pump.png" class="details" alt="Fuel" /><span>Full to Full</span></li>
+                </ul>
+                <button type="button" class="btn btn-card book-car-btn" data-car="Rolls-Royce Cullinan (₹8,499)">
+                  Rent Cullinan
+                </button>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile-img-wrap">
+                <img src="assets/images/Telsa.jpeg" alt="Tesla Model X" />
+                <span class="discount-badge">20% OFF</span>
+                <span class="price-badge"><del>₹9,650</del> ₹7,699</span>
+              </div>
+              <div class="tile-body">
+                <h3>Tesla Model X</h3>
+                <ul class="specs-list">
+                  <li><img src="assets/images/MAN.png" class="details" alt="Passengers" /><span>5 Passenger Seats</span></li>
+                  <li><img src="assets/images/BAG.png" class="details" alt="Luggage" /><span>1 Large, 2 Small Bags</span></li>
+                  <li><img src="assets/images/kilometer.png" class="details" alt="Mileage" /><span>50 km/Day (₹20/km extra, excl. tax)</span></li>
+                  <li><img src="assets/images/automatic.png" class="details" alt="Transmission" /><span>Automatic / Manual</span></li>
+                  <li><img src="assets/images/Air Conditioning.png" class="details" alt="Air Conditioning" /><span>Air-Conditioning</span></li>
+                  <li><img src="assets/images/car-door.png" class="details" alt="Doors" /><span>4 Doors</span></li>
+                  <li><img src="assets/images/petrol pump.png" class="details" alt="Fuel" /><span>Full to Full</span></li>
+                </ul>
+                <button type="button" class="btn btn-card book-car-btn" data-car="Tesla Model X (₹7,699)">
+                  Rent Model X
+                </button>
+              </div>
+            </article>
           </div>
         </div>
       </section>
+
       <section id="our-service" class="sec-padding">
-        <h3 class="section-heading">OUR SERVICE</h3>
-        <div class="sec-content-div">
-          <div class="bars">
-            <div class="icon-container">
-              <img src="/images/About.png" alt="" />
+        <div class="container">
+          <h2 class="section-heading">OUR SERVICE</h2>
+          <p class="section-subheading">
+            Built on trust, transparency, and an uncompromising commitment to quality.
+          </p>
+          <div class="service-list">
+            <div class="bars">
+              <div class="icon-container">
+                <img src="assets/images/About.png" alt="About Spark Service" />
+              </div>
+              <div class="txt-container">
+                <h3>About</h3>
+                <p>
+                  We aim to set the standard for service excellence in our
+                  industry while fostering unparalleled customer loyalty.
+                </p>
+              </div>
             </div>
-            <div class="txt-container">
-              <h5>About</h5>
-              <p>"We aim to set the standard for service excellence in our industry while fostering unparalleled customer loyalty."</p>
+
+            <div class="bars">
+              <div class="icon-container">
+                <img src="assets/images/Goals.png" alt="Our Mission" />
+              </div>
+              <div class="txt-container">
+                <h3>Our Mission</h3>
+                <p>
+                  Our goal is to deliver a hassle-free car rental experience,
+                  offering top-notch services tailored to each customer's unique
+                  requirements. We embody the "We Try Harder&reg;" ethos with
+                  expertise, empathy, and a commitment to excellence.
+                </p>
+              </div>
             </div>
-          </div>
-          <div class="bars">
-            <div class="icon-container">
-              <img src="/images/Goals.png" alt="" />
+
+            <div class="bars">
+              <div class="icon-container">
+                <img src="assets/images/Value.png" alt="Our Values" />
+              </div>
+              <div class="txt-container">
+                <h3>Our Values</h3>
+                <p>
+                  We pledge to fulfill all obligations to our customers,
+                  employees, and shareholders. We conduct business with steadfast
+                  principles of honesty, trustworthiness, professionalism, and
+                  ethical conduct, believing in transparent and regular
+                  communication.
+                </p>
+              </div>
             </div>
-            <div class="txt-container">
-              <h5>Our mission</h5>
-              <p>"Our goal is to deliver a hassle-free car rental experience, offering top-notch services tailored to each customer's unique requirements. We embody the 'We Try Harder®' ethos with expertise, empathy, and a commitment to excellence."
-              </p>
+
+            <div class="bars">
+              <div class="icon-container">
+                <img src="assets/images/Quality.png" alt="Quality" />
+              </div>
+              <div class="txt-container">
+                <h3>Quality</h3>
+                <p>
+                  Our priority is always the satisfaction of our customers. We
+                  ensure that the "We Try Harder&reg;" philosophy guides all our
+                  actions and shines in our customer service.
+                </p>
+              </div>
             </div>
-          </div>
-          <div class="bars">
-            <div class="icon-container">
-              <img src="/images/Value.png" alt="" />
-            </div>
-            <div class="txt-container">
-              <h5>Our values</h5>
-              <p>"We pledge to fulfill all obligations to our customers, employees, and shareholders."We conduct business with steadfast principles of honesty, trustworthiness, professionalism, and ethical conduct."We believe in transparent and regular communication, sharing knowledge promptly and openly."
-              </p>
-            </div>
-          </div>
-          <div class="bars">
-            <div class="icon-container">
-              <img src="/images/Quality.png" alt="" />
-            </div>
-            <div class="txt-container">
-              <h5>Quality</h5>
-              <p>"Our priority is always the satisfaction of our customers."We ensure that the 'We Try Harder®' philosophy guides all our actions and shines in our customer service."
-              </p>
-            </div>
-          </div>
-          <div class="bars">
-            <div class="icon-container">
-              <img src="/images/respect.png" alt="" />
-            </div>
-            <div class="txt-container">
-              <h5>Respect for the Individual</h5>
-              <p>"We approach every individual we work with respect, professionalism, and honor."We communicate clear expectations to our employees and provide them with honest and timely feedback on their performance."We embrace diverse ideas, cultures, ethnicities, and backgrounds to enrich our offerings and value to customers."
-              </p>
+
+            <div class="bars">
+              <div class="icon-container">
+                <img src="assets/images/respect.png" alt="Respect for the Individual" />
+              </div>
+              <div class="txt-container">
+                <h3>Respect for the Individual</h3>
+                <p>
+                  We approach every individual we work with respect,
+                  professionalism, and honor. We embrace diverse ideas,
+                  cultures, ethnicities, and backgrounds to enrich our offerings
+                  and value to customers.
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </section>
+
       <section id="benefits" class="sec-padding">
-        <h3 class="section-heading">BENEFITS</h3>
-        <div class="sec-content-div flexible">
-          <iframe id="video" width="560" title="Benefits" height="315" src="/images/Comapny Video Clip.mp4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"allowfullscreen></iframe>
+        <div class="container">
+          <h2 class="section-heading">BENEFITS</h2>
+          <p class="section-subheading">
+            See why drivers choose Spark Car Rental for every occasion.
+          </p>
+          <div class="video-wrapper">
+            <video id="video" controls preload="metadata" playsinline poster="assets/images/CAr.jpeg">
+              <source src="assets/video/Comapny Video Clip.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
         </div>
       </section>
+
       <section class="sec-padding" id="contact">
-        <h3 class="section-heading">CONTACT</h3>
-        <div class="sec-content-div flexible">
-          <h6>To make an order or just to know more contact us :</h6>
-          <form id="form" method="POST">
-            <input type="email" name="email" id="email" placeholder="Your Email Address"required/>
-            <input type="submit" class="btn" id="submit" value="Know More" />
+        <div class="container contact-box">
+          <h2 class="section-heading">CONTACT &amp; BOOKING</h2>
+          <p class="contact-lead">
+            Ready to hit the road? Select your preferred vehicle and enter your
+            email to get started.
+          </p>
+          <form id="form" novalidate>
+            <div class="form-row">
+              <select id="car-select" name="car" aria-label="Select a vehicle">
+                <option value="">Any Available Vehicle</option>
+                <option value="MG HS (₹4,999)">MG HS — ₹4,999</option>
+                <option value="Mahindra XUV700 (₹4,299)">Mahindra XUV700 — ₹4,299</option>
+                <option value="BMW M3 (₹5,999)">BMW M3 — ₹5,999</option>
+                <option value="Ford Mustang (₹5,299)">Ford Mustang — ₹5,299</option>
+                <option value="Rolls-Royce Cullinan (₹8,499)">Rolls-Royce Cullinan — ₹8,499</option>
+                <option value="Tesla Model X (₹7,699)">Tesla Model X — ₹7,699</option>
+              </select>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Your Email Address"
+                required
+              />
+              <button type="submit" class="btn" id="submit">Know More</button>
+            </div>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
           </form>
         </div>
       </section>
     </main>
+
     <footer>
-      Created by<a href="#"> Alok</a>
+      <div class="container footer-content">
+        <p>&copy; 2026 Spark Car Rental. All rights reserved.</p>
+        <p>Created by <a href="#home-sec">Alok</a></p>
+      </div>
     </footer>
   </body>
 </html>
