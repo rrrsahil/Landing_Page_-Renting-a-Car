@@ -33,14 +33,6 @@ Visitors can browse the luxury car fleet with transparent `₹` pricing and disc
 
 ![Spark Car Rental Desktop Hero](screenshot/desktop-hero.png)
 
-### Full Page View
-
-![Spark Car Rental Full Page](screenshot/desktop-full.png)
-
-### Mobile View
-
-![Spark Car Rental Mobile View](screenshot/mobile-view.png)
-
 ---
 
 ## Features
@@ -94,14 +86,14 @@ Landing_Page_-Renting-a-Car/
 │   └── script.js               # Mobile menu, scroll reveal & booking form logic
 │
 ├── assets/
+│   ├── favicon.svg             # Custom Spark Car Rental SVG favicon
 │   ├── images/                 # Brand logo, hero graphic, car photos & spec icons
 │   └── video/
 │       └── Comapny Video Clip.mp4
 │
 └── screenshot/                 # Desktop & mobile UI screenshots
     ├── desktop-hero.png
-    ├── desktop-full.png
-    └── mobile-view.png
+
 ```
 
 ---
